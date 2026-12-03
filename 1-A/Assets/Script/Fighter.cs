@@ -10,20 +10,14 @@ public class Fighter
         this.name = name;
         this.name = name;
     }
-    public int GetDamageTo(Fighter target)
-    {
-        
-    }
+    
 
     public void TakeDamage(int damage)
     {
        
     }
 
-    public bool IsDead()
-    {
-       
-    }
+    
 }
 
 
